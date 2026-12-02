@@ -1,0 +1,747 @@
+{
+ "views": [
+  {
+   "title": "Apple TV",
+   "path": "wohnzimmer-appletv",
+   "icon": "mdi:set-top-box",
+   "type": "sections",
+   "max_columns": 1,
+   "cards": [],
+   "sections": [
+    {
+     "type": "grid",
+     "cards": [
+      {
+       "type": "custom:i18n-card",
+       "card": {
+        "type": "custom:bubble-card",
+        "card_type": "separator",
+        "name": "t:apple_tv_living_room",
+        "icon": "mdi:apple"
+       }
+      },
+      {
+       "type": "custom:bubble-card",
+       "card_type": "media-player",
+       "entity": "media_player.wohnzimmer_apple_tv_wohnzimmer",
+       "name": "Apple TV",
+       "icon": "mdi:apple",
+       "main_buttons_position": "bottom",
+       "hide": {
+        "volume_button": true
+       },
+       "rows": 2,
+       "grid_options": {
+        "columns": 12,
+        "rows": 2
+       }
+      },
+      {
+       "type": "custom:i18n-card",
+       "grid_options": {
+        "columns": 12,
+        "rows": 6
+       },
+       "card": {
+        "type": "custom:bubble-card",
+        "card_type": "sub-buttons",
+        "rows": 6,
+        "grid_options": {
+         "columns": 12,
+         "rows": 6
+        },
+        "styles": ".dpad { border-radius: 50% !important; }",
+        "sub_button": {
+         "main": [],
+         "bottom_layout": "rows",
+         "bottom": [
+          {
+           "name": "t:dpad_top",
+           "justify_content": "center",
+           "group": [
+            {
+             "name": "t:up",
+             "icon": "mdi:chevron-up",
+             "css_class": "dpad",
+             "fill_width": false,
+             "width": 64,
+             "custom_height": 64,
+             "tap_action": {
+              "action": "perform-action",
+              "perform_action": "button.press",
+              "target": {
+               "entity_id": "button.wohnzimmer_apple_tv_wohnzimmer_up"
+              }
+             },
+             "hold_action": {
+              "action": "none"
+             }
+            }
+           ]
+          },
+          {
+           "name": "t:dpad_middle",
+           "justify_content": "center",
+           "group": [
+            {
+             "name": "t:left",
+             "icon": "mdi:chevron-left",
+             "css_class": "dpad",
+             "fill_width": false,
+             "width": 64,
+             "custom_height": 64,
+             "tap_action": {
+              "action": "perform-action",
+              "perform_action": "button.press",
+              "target": {
+               "entity_id": "button.wohnzimmer_apple_tv_wohnzimmer_left"
+              }
+             },
+             "hold_action": {
+              "action": "none"
+             }
+            },
+            {
+             "name": "t:ok",
+             "css_class": "dpad-ok",
+             "show_name": true,
+             "show_icon": false,
+             "fill_width": false,
+             "width": 80,
+             "custom_height": 80,
+             "tap_action": {
+              "action": "perform-action",
+              "perform_action": "button.press",
+              "target": {
+               "entity_id": "button.wohnzimmer_apple_tv_wohnzimmer_select"
+              }
+             },
+             "hold_action": {
+              "action": "none"
+             }
+            },
+            {
+             "name": "t:right",
+             "icon": "mdi:chevron-right",
+             "css_class": "dpad",
+             "fill_width": false,
+             "width": 64,
+             "custom_height": 64,
+             "tap_action": {
+              "action": "perform-action",
+              "perform_action": "button.press",
+              "target": {
+               "entity_id": "button.wohnzimmer_apple_tv_wohnzimmer_right"
+              }
+             },
+             "hold_action": {
+              "action": "none"
+             }
+            }
+           ]
+          },
+          {
+           "name": "t:dpad_bottom",
+           "justify_content": "center",
+           "group": [
+            {
+             "name": "t:down",
+             "icon": "mdi:chevron-down",
+             "css_class": "dpad",
+             "fill_width": false,
+             "width": 64,
+             "custom_height": 64,
+             "tap_action": {
+              "action": "perform-action",
+              "perform_action": "button.press",
+              "target": {
+               "entity_id": "button.wohnzimmer_apple_tv_wohnzimmer_down"
+              }
+             },
+             "hold_action": {
+              "action": "none"
+             }
+            }
+           ]
+          },
+          {
+           "name": "t:menu",
+           "justify_content": "fill",
+           "group": [
+            {
+             "name": "t:back",
+             "icon": "mdi:arrow-u-left-top",
+             "css_class": "remote-key",
+             "custom_height": 52,
+             "tap_action": {
+              "action": "perform-action",
+              "perform_action": "button.press",
+              "target": {
+               "entity_id": "button.wohnzimmer_apple_tv_wohnzimmer_back"
+              }
+             },
+             "hold_action": {
+              "action": "perform-action",
+              "perform_action": "button.press",
+              "target": {
+               "entity_id": "button.wohnzimmer_apple_tv_wohnzimmer_back_long_press"
+              }
+             }
+            },
+            {
+             "name": "t:tv",
+             "icon": "mdi:television",
+             "css_class": "remote-key",
+             "custom_height": 52,
+             "tap_action": {
+              "action": "perform-action",
+              "perform_action": "button.press",
+              "target": {
+               "entity_id": "button.wohnzimmer_apple_tv_wohnzimmer_tv"
+              }
+             },
+             "hold_action": {
+              "action": "perform-action",
+              "perform_action": "button.press",
+              "target": {
+               "entity_id": "button.wohnzimmer_apple_tv_wohnzimmer_tv_long_press"
+              }
+             }
+            }
+           ]
+          },
+          {
+           "name": "t:volume",
+           "justify_content": "fill",
+           "group": [
+            {
+             "name": "t:volume_down",
+             "icon": "mdi:volume-minus",
+             "css_class": "remote-key",
+             "custom_height": 52,
+             "tap_action": {
+              "action": "perform-action",
+              "perform_action": "media_player.volume_down",
+              "target": {
+               "entity_id": "media_player.wohnzimmer_apple_tv_wohnzimmer"
+              }
+             },
+             "hold_action": {
+              "action": "none"
+             }
+            },
+            {
+             "name": "t:volume_up",
+             "icon": "mdi:volume-plus",
+             "css_class": "remote-key",
+             "custom_height": 52,
+             "tap_action": {
+              "action": "perform-action",
+              "perform_action": "media_player.volume_up",
+              "target": {
+               "entity_id": "media_player.wohnzimmer_apple_tv_wohnzimmer"
+              }
+             },
+             "hold_action": {
+              "action": "none"
+             }
+            }
+           ]
+          }
+         ]
+        }
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Amp",
+   "path": "wohnzimmer-amp",
+   "icon": "mdi:amplifier",
+   "type": "sections",
+   "max_columns": 1,
+   "cards": [],
+   "sections": [
+    {
+     "type": "grid",
+     "cards": [
+      {
+       "type": "custom:bubble-card",
+       "card_type": "separator",
+       "name": "Pro-Ject PreBox DS2",
+       "icon": "mdi:amplifier"
+      },
+      {
+       "type": "custom:i18n-card",
+       "grid_options": {
+        "columns": 12,
+        "rows": 4
+       },
+       "card": {
+        "type": "custom:bubble-card",
+        "card_type": "sub-buttons",
+        "rows": 4,
+        "sub_button": {
+         "main": [],
+         "bottom_layout": "rows",
+         "bottom": [
+          {
+           "name": "t:power",
+           "justify_content": "fill",
+           "group": [
+            {
+             "name": "t:power_on",
+             "icon": "mdi:power",
+             "css_class": "remote-key",
+             "show_name": true,
+             "custom_height": 52,
+             "tap_action": {
+              "action": "perform-action",
+              "perform_action": "button.press",
+              "target": {
+               "entity_id": "button.ir_pro_ject_prebox_ds2_power_on"
+              }
+             },
+             "hold_action": {
+              "action": "none"
+             }
+            },
+            {
+             "name": "t:power_off",
+             "icon": "mdi:power-off",
+             "css_class": "remote-key",
+             "show_name": true,
+             "custom_height": 52,
+             "tap_action": {
+              "action": "perform-action",
+              "perform_action": "button.press",
+              "target": {
+               "entity_id": "button.ir_pro_ject_prebox_ds2_power_off"
+              }
+             },
+             "hold_action": {
+              "action": "none"
+             }
+            }
+           ]
+          },
+          {
+           "name": "t:volume",
+           "justify_content": "fill",
+           "group": [
+            {
+             "name": "t:volume_down",
+             "icon": "mdi:volume-minus",
+             "css_class": "remote-key",
+             "custom_height": 52,
+             "tap_action": {
+              "action": "perform-action",
+              "perform_action": "button.press",
+              "target": {
+               "entity_id": "button.ir_pro_ject_prebox_ds2_vol_down"
+              }
+             },
+             "hold_action": {
+              "action": "none"
+             }
+            },
+            {
+             "name": "t:volume_up",
+             "icon": "mdi:volume-plus",
+             "css_class": "remote-key",
+             "custom_height": 52,
+             "tap_action": {
+              "action": "perform-action",
+              "perform_action": "button.press",
+              "target": {
+               "entity_id": "button.ir_pro_ject_prebox_ds2_vol_up"
+              }
+             },
+             "hold_action": {
+              "action": "none"
+             }
+            }
+           ]
+          },
+          {
+           "name": "t:input",
+           "justify_content": "fill",
+           "group": [
+            {
+             "name": "1",
+             "css_class": "input-key",
+             "show_name": true,
+             "show_icon": false,
+             "custom_height": 52,
+             "tap_action": {
+              "action": "perform-action",
+              "perform_action": "button.press",
+              "target": {
+               "entity_id": "button.ir_pro_ject_prebox_ds2_input1"
+              }
+             },
+             "hold_action": {
+              "action": "none"
+             }
+            },
+            {
+             "name": "2",
+             "css_class": "input-key",
+             "show_name": true,
+             "show_icon": false,
+             "custom_height": 52,
+             "tap_action": {
+              "action": "perform-action",
+              "perform_action": "button.press",
+              "target": {
+               "entity_id": "button.ir_pro_ject_prebox_ds2_input2"
+              }
+             },
+             "hold_action": {
+              "action": "none"
+             }
+            },
+            {
+             "name": "3",
+             "css_class": "input-key",
+             "show_name": true,
+             "show_icon": false,
+             "custom_height": 52,
+             "tap_action": {
+              "action": "perform-action",
+              "perform_action": "button.press",
+              "target": {
+               "entity_id": "button.ir_pro_ject_prebox_ds2_input3"
+              }
+             },
+             "hold_action": {
+              "action": "none"
+             }
+            },
+            {
+             "name": "4",
+             "css_class": "input-key",
+             "show_name": true,
+             "show_icon": false,
+             "custom_height": 52,
+             "tap_action": {
+              "action": "perform-action",
+              "perform_action": "button.press",
+              "target": {
+               "entity_id": "button.ir_pro_ject_prebox_ds2_input4"
+              }
+             },
+             "hold_action": {
+              "action": "none"
+             }
+            },
+            {
+             "name": "5",
+             "css_class": "input-key",
+             "show_name": true,
+             "show_icon": false,
+             "custom_height": 52,
+             "tap_action": {
+              "action": "perform-action",
+              "perform_action": "button.press",
+              "target": {
+               "entity_id": "button.ir_pro_ject_prebox_ds2_input5"
+              }
+             },
+             "hold_action": {
+              "action": "none"
+             }
+            }
+           ]
+          }
+         ]
+        }
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "DMP-A6",
+   "path": "wohnzimmer-dmp-a6",
+   "icon": "mdi:music-box",
+   "type": "sections",
+   "max_columns": 1,
+   "cards": [],
+   "sections": [
+    {
+     "type": "grid",
+     "cards": [
+      {
+       "type": "custom:bubble-card",
+       "card_type": "separator",
+       "name": "Eversolo DMP-A6",
+       "icon": "mdi:music-box"
+      },
+      {
+       "type": "custom:i18n-card",
+       "card": {
+        "type": "custom:bubble-card",
+        "card_type": "sub-buttons",
+        "rows": 4,
+        "sub_button": {
+         "main": [],
+         "bottom_layout": "rows",
+         "bottom": [
+          {
+           "name": "t:playback",
+           "justify_content": "center",
+           "group": [
+            {
+             "name": "t:previous",
+             "icon": "mdi:skip-previous",
+             "css_class": "dpad",
+             "fill_width": false,
+             "width": 64,
+             "custom_height": 64,
+             "tap_action": {
+              "action": "perform-action",
+              "perform_action": "media_player.media_previous_track",
+              "target": {
+               "entity_id": "media_player.wohnzimmer_dmp_a6"
+              }
+             },
+             "hold_action": {
+              "action": "none"
+             }
+            },
+            {
+             "name": "t:play_pause",
+             "icon": "mdi:play-pause",
+             "css_class": "dpad-ok",
+             "fill_width": false,
+             "width": 80,
+             "custom_height": 80,
+             "tap_action": {
+              "action": "perform-action",
+              "perform_action": "media_player.media_play_pause",
+              "target": {
+               "entity_id": "media_player.wohnzimmer_dmp_a6"
+              }
+             },
+             "hold_action": {
+              "action": "none"
+             }
+            },
+            {
+             "name": "t:next",
+             "icon": "mdi:skip-next",
+             "css_class": "dpad",
+             "fill_width": false,
+             "width": 64,
+             "custom_height": 64,
+             "tap_action": {
+              "action": "perform-action",
+              "perform_action": "media_player.media_next_track",
+              "target": {
+               "entity_id": "media_player.wohnzimmer_dmp_a6"
+              }
+             },
+             "hold_action": {
+              "action": "none"
+             }
+            }
+           ]
+          },
+          {
+           "name": "t:volume",
+           "justify_content": "fill",
+           "group": [
+            {
+             "name": "t:volume_down",
+             "icon": "mdi:volume-minus",
+             "css_class": "remote-key",
+             "custom_height": 52,
+             "tap_action": {
+              "action": "perform-action",
+              "perform_action": "media_player.volume_down",
+              "target": {
+               "entity_id": "media_player.wohnzimmer_dmp_a6"
+              }
+             },
+             "hold_action": {
+              "action": "none"
+             }
+            },
+            {
+             "name": "t:mute",
+             "icon": "mdi:volume-mute",
+             "css_class": "remote-key",
+             "custom_height": 52,
+             "tap_action": {
+              "action": "perform-action",
+              "perform_action": "script.dmp_a6_toggle_mute"
+             },
+             "hold_action": {
+              "action": "none"
+             }
+            },
+            {
+             "name": "t:volume_up",
+             "icon": "mdi:volume-plus",
+             "css_class": "remote-key",
+             "custom_height": 52,
+             "tap_action": {
+              "action": "perform-action",
+              "perform_action": "media_player.volume_up",
+              "target": {
+               "entity_id": "media_player.wohnzimmer_dmp_a6"
+              }
+             },
+             "hold_action": {
+              "action": "none"
+             }
+            }
+           ]
+          },
+          {
+           "name": "t:mode",
+           "justify_content": "fill",
+           "group": [
+            {
+             "name": "t:shuffle",
+             "icon": "mdi:shuffle-variant",
+             "css_class": "remote-key",
+             "show_name": true,
+             "custom_height": 52,
+             "tap_action": {
+              "action": "perform-action",
+              "perform_action": "script.dmp_a6_toggle_shuffle"
+             },
+             "hold_action": {
+              "action": "none"
+             }
+            },
+            {
+             "name": "t:repeat",
+             "icon": "mdi:repeat",
+             "css_class": "remote-key",
+             "show_name": true,
+             "custom_height": 52,
+             "tap_action": {
+              "action": "perform-action",
+              "perform_action": "script.dmp_a6_cycle_repeat"
+             },
+             "hold_action": {
+              "action": "none"
+             }
+            }
+           ]
+          }
+         ]
+        }
+       }
+      },
+      {
+       "type": "custom:i18n-card",
+       "card": {
+        "type": "custom:bubble-card",
+        "card_type": "select",
+        "entity": "select.wohnzimmer_dmp_a6_audio_input",
+        "name": "t:input",
+        "icon": "mdi:import",
+        "show_state": true
+       }
+      },
+      {
+       "type": "custom:i18n-card",
+       "card": {
+        "type": "custom:bubble-card",
+        "card_type": "select",
+        "entity": "select.wohnzimmer_dmp_a6_audio_output",
+        "name": "t:output",
+        "icon": "mdi:export",
+        "show_state": true
+       }
+      },
+      {
+       "type": "custom:i18n-card",
+       "card": {
+        "type": "custom:bubble-card",
+        "card_type": "sub-buttons",
+        "rows": 1,
+        "sub_button": {
+         "main": [],
+         "bottom_layout": "rows",
+         "bottom": [
+          {
+           "name": "t:device",
+           "justify_content": "fill",
+           "group": [
+            {
+             "name": "t:display",
+             "icon": "mdi:monitor",
+             "css_class": "remote-key",
+             "show_name": true,
+             "custom_height": 52,
+             "tap_action": {
+              "action": "perform-action",
+              "perform_action": "button.press",
+              "target": {
+               "entity_id": "button.wohnzimmer_dmp_a6_screen"
+              }
+             },
+             "hold_action": {
+              "action": "none"
+             }
+            },
+            {
+             "name": "t:restart",
+             "icon": "mdi:restart",
+             "css_class": "remote-key",
+             "show_name": true,
+             "custom_height": 52,
+             "tap_action": {
+              "action": "perform-action",
+              "perform_action": "button.press",
+              "target": {
+               "entity_id": "button.wohnzimmer_dmp_a6_reboot"
+              },
+              "confirmation": {
+               "text": "t:confirm_restart_dmp_a6"
+              }
+             },
+             "hold_action": {
+              "action": "none"
+             }
+            },
+            {
+             "name": "t:power_off",
+             "icon": "mdi:power-off",
+             "css_class": "remote-key",
+             "show_name": true,
+             "custom_height": 52,
+             "tap_action": {
+              "action": "perform-action",
+              "perform_action": "media_player.turn_off",
+              "target": {
+               "entity_id": "media_player.wohnzimmer_dmp_a6"
+              },
+              "confirmation": {
+               "text": "t:confirm_power_off_dmp_a6"
+              }
+             },
+             "hold_action": {
+              "action": "none"
+             }
+            }
+           ]
+          }
+         ]
+        }
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

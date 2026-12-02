@@ -1,0 +1,64 @@
+{
+  "title": "Remotes",
+  "views": [
+    {
+      "title": "TV",
+      "path": "tv",
+      "cards": [
+        {
+          "type": "vertical-stack",
+          "cards": [
+            {
+              "type": "horizontal-stack",
+              "cards": [
+                {"type": "button", "name": "Power", "icon": "mdi:power", "tap_action": {"action": "toggle"}, "entity": "switch.tv"},
+                {"type": "button", "name": "Input", "icon": "mdi:import", "show_name": false,
+                 "tap_action": {"action": "perform-action", "perform_action": "remote.send_command", "target": {"entity_id": "remote.tv"}, "data": {"command": "input"}}}
+              ]
+            },
+            {
+              "type": "grid",
+              "columns": 3,
+              "cards": [
+                {"type": "button", "name": "1", "tap_action": {"action": "perform-action", "perform_action": "remote.send_command", "target": {"entity_id": "remote.tv"}, "data": {"command": "1"}}},
+                {"type": "button", "name": "2", "tap_action": {"action": "perform-action", "perform_action": "remote.send_command", "target": {"entity_id": "remote.tv"}, "data": {"command": "2"}}},
+                {"type": "button", "name": "3", "tap_action": {"action": "perform-action", "perform_action": "remote.send_command", "target": {"entity_id": "remote.tv"}, "data": {"command": "3"}}},
+                {"type": "button", "name": "4", "tap_action": {"action": "perform-action", "perform_action": "remote.send_command", "target": {"entity_id": "remote.tv"}, "data": {"command": "4"}}},
+                {"type": "button", "name": "5", "tap_action": {"action": "perform-action", "perform_action": "remote.send_command", "target": {"entity_id": "remote.tv"}, "data": {"command": "5"}}},
+                {"type": "button", "name": "6", "tap_action": {"action": "perform-action", "perform_action": "remote.send_command", "target": {"entity_id": "remote.tv"}, "data": {"command": "6"}}},
+                {"type": "button", "name": "7", "tap_action": {"action": "perform-action", "perform_action": "remote.send_command", "target": {"entity_id": "remote.tv"}, "data": {"command": "7"}}},
+                {"type": "button", "name": "8", "tap_action": {"action": "perform-action", "perform_action": "remote.send_command", "target": {"entity_id": "remote.tv"}, "data": {"command": "8"}}},
+                {"type": "button", "name": "9", "tap_action": {"action": "perform-action", "perform_action": "remote.send_command", "target": {"entity_id": "remote.tv"}, "data": {"command": "9"}}}
+              ]
+            },
+            {
+              "type": "button", "name": "Vol +", "icon": "mdi:volume-plus",
+              "tap_action": {"action": "perform-action", "perform_action": "remote.send_command", "target": {"entity_id": "remote.tv"}, "data": {"command": "volume_up"}},
+              "hold_action": {"action": "perform-action", "perform_action": "remote.send_command", "target": {"entity_id": "remote.tv"}, "data": {"command": "volume_up"}}
+            }
+          ]
+        },
+        {"type": "history-graph", "entities": ["sensor.x"]}
+      ]
+    },
+    {
+      "path": "receiver",
+      "cards": [
+        {"type": "button", "entity": "media_player.avr", "tap_action": {"action": "call-service", "service": "media_player.volume_up", "service_data": {"entity_id": "media_player.avr"}}},
+        {"type": "button", "name": "Info", "tap_action": {"action": "navigate", "navigation_path": "/x"}}
+      ]
+    },
+    {
+      "title": "Graphs only",
+      "cards": [{"type": "history-graph", "entities": ["sensor.x"]}]
+    },
+    {
+      "title": "Hidden",
+      "visible": false,
+      "cards": [{"type": "button", "name": "X", "tap_action": {"action": "toggle"}, "entity": "light.x"}]
+    },
+    {
+      "cards": [{"type": "button", "name": "Lamp", "entity": "light.lamp", "tap_action": {"action": "toggle"}}]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "views": [
+    {
+      "title": "Light",
+      "type": "sections",
+      "sections": [
+        {
+          "type": "grid",
+          "cards": [
+            {"type": "heading", "heading": "Living room"},
+            {"type": "button", "name": "On", "tap_action": {"action": "perform-action", "perform_action": "light.turn_on", "target": {"entity_id": "light.living"}}}
+          ]
+        },
+        {
+          "type": "grid",
+          "cards": [
+            {"type": "button", "name": "A", "tap_action": {"action": "toggle"}, "entity": "light.a"},
+            {"type": "button", "name": "B", "tap_action": {"action": "toggle"}, "entity": "light.b"}
+          ]
+        },
+        {"type": "grid", "cards": [{"type": "tile", "entity": "light.c"}]}
+      ]
+    }
+  ]
+}

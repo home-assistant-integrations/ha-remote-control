@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Home Assistant often runs on the local network over plain HTTP
+  (e.g. http://homeassistant.local:8123). The server address is entered by
+  the user at runtime, so cleartext cannot be limited to fixed domains.
+  The app warns the user in the setup screen when http:// is used.
+-->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="true">
+        <trust-anchors>
+            <certificates src="system" />
+        </trust-anchors>
+    </base-config>
+</network-security-config>
