@@ -49,4 +49,3 @@ Layered modules under `lib/`; features only depend downward:
 - Riverpod 3 retries failing providers by default; `configProvider`/`remotesProvider` disable that (`retry: _noRetry`).
 - Dart SDK constraint `^3.14.0`; Flutter stable 3.50.
 - macOS Runner is signed with "Apple Development" + team (not ad-hoc): the legacy keychain and the sandbox container are bound to the code-signing requirement, and ad-hoc builds change it every build (password prompt each start). Changing the identity triggers a one-time system consent for the container — the app hangs in `_libsecinit_appsandbox` until the user answers it.
-- Not a git repository yet.
