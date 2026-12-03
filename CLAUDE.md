@@ -21,6 +21,8 @@ flutter run -d macos                  # or ios / android / windows / linux
 
 `lib/ha` and `lib/dashboard` stay free of UI imports. Regenerate the icon map with `python3 tool/generate_mdi_icon_map.py` (MDI version must match the `flutter_mdi_icons` font).
 
+App icons: `python3 tool/generate_app_icons.py` (needs `rsvg-convert`) writes `assets/icon/*` + the multi-size Windows `.ico`, then `dart run flutter_launcher_icons` writes Android/iOS/macOS; afterwards `git checkout ios/Runner.xcodeproj/project.pbxproj` (the generator corrupts `ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS`). Linux installs `icon_rounded.png` as `data/app_icon.png` and sets it in `my_application.cc`.
+
 ## Planning workflow (OpenSpec)
 
 Changes are spec-driven with the `openspec` CLI (`openspec/config.yaml`, schema `spec-driven`). Skills/commands in `.claude/`: `/opsx:propose`, `/opsx:update`, `/opsx:apply`, `/opsx:sync`, `/opsx:archive`, `/opsx:explore`.
